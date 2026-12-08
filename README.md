@@ -9,8 +9,8 @@
 
 | Parameter | Details |
 | :--- | :--- |
-| **Student Name** | R K MADAN |
-| **USN** | 1WA24CS225 |
+| **Student Name** | Sreejeeta Roy |
+| **USN** | 1BF24CS300 |
 | **Course Title** | Computer Networks |
 | **Course Code** | 25CS5PCCON |
 | **Semester** | 5th Semester |
